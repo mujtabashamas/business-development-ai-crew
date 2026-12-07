@@ -1,0 +1,20 @@
+{
+  "firstName": "[FIRST NAME]",
+  "lastName": "[LAST NAME]",
+  "preferredName": "[PREFERRED NAME]",
+  "email": "[APPLICATION EMAIL]",
+  "linkedinEmail": "[EMAIL ON YOUR LINKEDIN ACCOUNT, if different]",
+  "gmailAccountIndex": 0,
+  "phone": {
+    "country": "[COUNTRY NAME as forms list it, e.g. Canada]",
+    "countryCode": "[DIAL CODE, e.g. +1]",
+    "isoCode": "[ISO CODE lower case, e.g. ca]",
+    "national": "[NUMBER WITHOUT DIAL CODE]",
+    "display": "[FULL NUMBER, e.g. +1 416 555 0100]"
+  },
+  "city": "[CITY]",
+  "linkedin": "https://www.linkedin.com/in/[HANDLE]/",
+  "github": "https://github.com/[HANDLE]",
+  "portfolio": "https://[YOUR SITE]",
+  "resume": "artifacts/resumes/[YOUR-RESUME].pdf"
+}

@@ -1,0 +1,9 @@
+{
+  "keywords": ["[JOB TITLE 1]", "[JOB TITLE 2]"],
+  "linkedinGeos": [
+    { "name": "Worldwide", "id": "92000000" },
+    { "name": "EMEA", "id": "91000006" },
+    { "name": "APAC", "id": "91000003" }
+  ],
+  "_note": "Add your own country: search it on LinkedIn Jobs and copy geoId from the URL."
+}

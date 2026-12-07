@@ -1,0 +1,54 @@
+candidate:
+  name: "[YOUR NAME]"
+  profile: context/candidate-profile.md
+  proof: context/proof-and-links.md
+  resume_manifest: artifacts/resumes/manifest.json
+
+targeting:
+  minimum_score: 75
+  review_score: 60
+  role_families:
+    - "[TARGET ROLE 1]"
+    - "[TARGET ROLE 2]"
+  locations:
+    - "[e.g. Remote worldwide from YOUR COUNTRY]"
+  require_explicit_remote_eligibility_for_your_country: true
+  minimum_salary_usd: null
+  minimum_hourly_rate_usd: null
+  minimum_compensation_usd: 1000
+  minimum_compensation_basis: unconfirmed
+  employment_types:
+    - full_time
+    - contract
+    - fractional
+    - other_legitimate
+  company_stage_preferences: []
+  availability: immediate_or_flexible
+    priority_domain_intersections: []
+  easy_apply_strategy: secondary
+
+workflow:
+  execution_mode: manual_daily_codex_run
+  background_scheduler: false
+  auto_submit: false
+  browser_assisted_submission: true
+  protected_step_mode: visible_manual_assist
+  automated_submit_requires_no_protected_steps: true
+  require_human_approval: true
+  batch_approval: true
+  daily_application_limit: null
+  follow_up_business_days: 5
+  maximum_follow_ups: 2
+
+sources:
+  direct_employer_career_pages: true
+  company_ats: true
+  job_boards_for_discovery_only: true
+  prefer_canonical_employer_application_url: true
+  require_identifiable_employer: true
+  freelance_marketplaces: false
+  linkedin_discovery: true
+  linkedin_easy_apply: true
+  linkedin_application_mode: visible_manual_assist
+  recruiter_messages: true
+  referrals: true

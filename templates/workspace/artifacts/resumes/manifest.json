@@ -1,0 +1,6 @@
+{
+  "canonicalResume": "[YOUR-RESUME].pdf",
+  "resumes": [
+    { "file": "[YOUR-RESUME].pdf", "version": "[YYYY-MM-DD]", "status": "canonical", "sha256": "[run: shasum -a 256 file]", "verifiedAt": "[YYYY-MM-DD]", "roleLanes": [] }
+  ]
+}

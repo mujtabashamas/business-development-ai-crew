@@ -1,0 +1,9 @@
+{
+  "firstName": "Alex",
+  "lastName": "Example",
+  "email": "alex@example.com",
+  "phone": { "country": "Exampleland", "countryCode": "+00", "isoCode": "ex", "national": "1234567", "display": "+00 123 4567" },
+  "city": "Sampletown",
+  "linkedin": "https://www.linkedin.com/in/alex-example/",
+  "resume": "artifacts/resumes/alex-example-resume.pdf"
+}

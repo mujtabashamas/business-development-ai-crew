@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Job GTM approved application form plan",
+  "type": "object",
+  "required": ["jobId", "packetVersion", "url", "resume", "screenshot", "fields"],
+  "properties": {
+    "jobId": { "type": "string", "minLength": 1 },
+    "packetVersion": { "type": "string", "minLength": 1 },
+    "approvedPacketVersion": { "type": "string" },
+    "allowSubmit": { "type": "boolean", "default": false },
+    "url": { "type": "string", "pattern": "^https://" },
+    "resume": { "type": "string", "minLength": 1 },
+    "resumeSelector": { "type": "string" },
+    "screenshot": { "type": "string", "minLength": 1 },
+    "submissionScreenshot": { "type": "string" },
+    "submitSelector": { "type": "string" },
+    "submitText": { "type": "string" },
+    "fields": { "type": "object", "additionalProperties": { "type": "string" } },
+    "autocomplete": { "type": "array" },
+    "clickOptions": { "type": "array" },
+    "successPatterns": { "type": "array", "items": { "type": "string" } },
+    "failurePatterns": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}

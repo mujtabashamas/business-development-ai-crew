@@ -1,0 +1,14 @@
+{
+  "name": "job-gtm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "status": "node automation/status.mjs",
+    "validate": "node automation/validate-workspace.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.48.0"
+  },
+  "engines": { "node": ">=20" }
+}
