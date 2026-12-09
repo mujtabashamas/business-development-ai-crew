@@ -28,8 +28,8 @@ Every script reads the candidate's details from `workspace/profile.json`. `templ
 ## Quick start
 
 ```bash
-git clone https://github.com/mujtabashamas/job-hunting-gtm.git
-cd job-hunting-gtm
+git clone https://github.com/mujtabashamas/job-hunting-crew.git
+cd job-hunting-crew
 npm install
 ```
 
