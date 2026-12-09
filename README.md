@@ -18,12 +18,10 @@ What it never does: invent experience, type passwords or one-time codes, solve o
 | `scripts/` | yes | Workspace setup, resume builder, tracker checks |
 | `templates/workspace/` | yes | Starter files for a new workspace |
 | `tests/` | yes | Tests against a made-up fixture profile |
-| `workspace/` | yes | Profile, facts, strategy, tracker, runs, daily log |
-| `workspace/resume-gtm/` | yes | Resume template and tailored resumes per application |
-| `linkedin/` | yes | LinkedIn post drafts, case-study and services images, and the scripts that build them |
-| `workspace/context/*.local.md` | **no** | Address, date of birth, passport and similar |
+| `workspace/` | **no** | Your personal data: profile, facts, strategy, tracker, runs, daily log, tailored resumes (`workspace/resume-gtm/`) |
+| `marketing/linkedin/` | **no** | LinkedIn post drafts, covers, case-study and services images, and the scripts that build them |
 
-Every script reads the candidate's details from `workspace/profile.json`. `templates/workspace/` holds blank starter files for a new candidate. Files ending `.local.md` and the browser profile are never committed.
+Every script reads the candidate's details from `workspace/profile.json`. `templates/workspace/` holds blank starter files for a new candidate. `workspace/`, `marketing/`, resume PDFs, `.local.md` files and the browser profile are never committed.
 
 ## Quick start
 

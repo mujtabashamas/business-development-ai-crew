@@ -21,3 +21,20 @@ scratch/
 
 # Logs
 *.log
+
+# ---- Personal data: never commit ----
+# The candidate's real workspace: profile, contact details, resumes,
+# applications, run outputs, tracking CSVs, daily logs.
+# The public starter copy lives in templates/workspace/.
+/workspace/
+
+# Marketing assets: LinkedIn covers, carousels, service images and their builders
+/marketing/
+
+# Resumes and personal documents anywhere
+*resume*.pdf
+*Resume*.pdf
+*.docx
+
+# Local Claude session launcher
+/resume.sh

@@ -1,6 +1,6 @@
 # Job hunt agent
 
-Engine at the root; the candidate's data in `workspace/` (or `$JOB_GTM_WORKSPACE`). Resumes: `workspace/resume-gtm/` (template in `template/`, one folder per application in `applications/`). LinkedIn posts and images: `linkedin/`.
+Engine at the root; the candidate's data in `workspace/` (or `$JOB_GTM_WORKSPACE`). Resumes: `workspace/resume-gtm/` (template in `template/`, one folder per application in `applications/`). LinkedIn posts and images: `marketing/linkedin/`. `workspace/` and `marketing/` are git-ignored: never commit them.
 
 Read before any work: `workspace/context/application-facts.md`, `workspace/context/candidate-profile.md`, `workspace/context/private-facts.local.md`, `workspace/strategy/targeting.md`, the newest file in `workspace/daily-log/`, and `workspace/tracking/applications.csv`.
 If the workspace does not exist, run `python3 scripts/init_workspace.py`, then `playbooks/01-onboarding.md`.
